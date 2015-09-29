@@ -1,6 +1,6 @@
 Welcome to the baksteg_geo wiki!
 
-Based on [Shazbot Manager](https://github.com/ShazbotLabs/shazbot_manager) for Drupal 8.
+Feature based on [Shazbot Manager](https://github.com/ShazbotLabs/shazbot_manager) for Drupal 8.
 
 Namespace: geo
 
